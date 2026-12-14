@@ -6,6 +6,12 @@ This project was bootstrapped with [Create React App](https://github.com/faceboo
 
 In the project directory, you can run:
 
+### `npm run dev`
+
+Runs the React client at [http://localhost:3000](http://localhost:3000) with API
+and WebSocket requests directed to the local FastAPI server on port 8001.
+Keep the backend running in a separate terminal.
+
 ### `npm start`
 
 Runs the app in the development mode.\

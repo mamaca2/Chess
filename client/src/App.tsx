@@ -115,7 +115,7 @@ export default function App() {
     intentionalLeaveRef.current = false;
 
     const socket = new WebSocket(
-      `${BASE_URL.replace("https", "wss")}/online/ws?token=skipbrowserwarning`
+      `${BASE_URL.replace(/^http/, "ws")}/online/ws?token=skipbrowserwarning`
     );
     ws.current = socket;
 
